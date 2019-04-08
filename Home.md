@@ -47,7 +47,7 @@
 - Chú ý: Git và GitHub **không giống nhau**, GitHub Desktop chỉ giúp làm việc với GitHub trực quan hơn (và nhìn bắt mắt hơn) vì cơ bản chỉ cần trang GitHub chính thống là đủ. Tải Git [ở đây](https://git-scm.com/downloads). Khi tải về có thể sử dụng Git trên Git Bash, Git CMD hoặc Git GUI, tùy các bạn thấy cách nào tiện hơn (nhắc nhỏ là giao diện của Git Bash đẹp hơn của Git CMD)
 
 # Các thao tác
-> Chỉ cần làm một lần
+**Chỉ cần làm một lần**
 
 > 1. clone từ GitHub chính (của leader)
 
@@ -55,7 +55,7 @@
 
 > 3. Cầu hình email trong thư mục mình làm việc bằng email của GitHub
 
-> Ứng với mỗi nhiệm vụ được giao
+**Ứng với mỗi nhiệm vụ được giao**
 
 > 1. Tạo một nhánh mới trong máy của mình (đọc phần tiếng Anh để biết cú pháp). Không làm trực tiếp trên nhánh master
 
@@ -65,7 +65,7 @@
 
 > 4. Nếu nhóm hài lòng, trong máy của mình, trộn nhánh tách rời với nhánh master bằng `git merge` rồi đẩy nhánh master lên GitHub. 
 
-> Làm nhiều lần
+**Làm nhiều lần**
 
 > `git log`, `git status`
 
