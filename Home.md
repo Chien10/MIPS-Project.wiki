@@ -41,7 +41,32 @@
 - Để tránh làm phức tạp hóa vấn đề phải sử dụng `git fork`, `git remote`, ... một cách bài bản, các bạn chỉ cần **clone trực tiếp project trên GitHub của leader** (Các bạn fork rồi thì ... chịu khó tạo một folder mới rồi clone về nghe 😸 ). Như vậy, mỗi lần `git push`, những thay đổi của các bạn sẽ được đưa trực tiếp lên GitHub của nhóm trưởng.
 - Đầu tiên, cần thực hiện cấu hình user.name và user.email trong Git Bash (mục After downloading Git). Ngoài ra, với mỗi một project, việc `git push` thay đổi lên Github sẽ bị chặn nếu không cấu hình riêng cho user.email trong project đó thư điện tử do GitHub cung cấp để tránh lộ email cá nhân. Vào **Settings -> Email**, xem mục **Primary email address** để biết email này rồi cấu hình email này cho project như việc cấu hình bình thường.
 - Sử dụng `git log` để kiểm tra những thay đổi, `git status` để xem các commit. **Mỗi lần viết, chỉnh sửa hay xóa code**, các bạn **phải dùng `git add` rồi `git commit`** để **lưu lại** những thay đổi này. Trong quá trình làm việc, nếu có các thay đổi quan trọng cũng phải thực hiện hai cú pháp này (đọc phần tiếng Anh để biết cách sử dụng cơ bản!).
-- Khi làm việc trên máy, tránh làm việc trực tiếp trên nhánh master mà cần phải tạo một nhánh mới cho mỗi vấn đề mình giải quyết. Sau đó mới hợp nhánh này với nhánh master để được kết quả cuối cùng trước khi đẩy lên GitHub. Hơn nữa, nếu không tạo nhánh mới sẽ không mở Pull Request được.
-- Sau khi đã push code của mình lên GitHub, phải mở **Pull Request** và ghi rõ mình đã làm những gì để **thông báo** với nhóm là có **thay đổi trong code**.
-- Nếu có Pull Request, phải đảm bảo bản clone về của mình được cập nhật, dùng lệnh `git pull` để làm việc này.
-- Chú ý: Git và GitHub là **khác nhau**, GitHub Desktop chỉ giúp làm việc với GitHub trực quan hơn (và nhìn bắt mắt hơn) vì cơ bản chỉ cần trang GitHub chính thống là đủ. Tải Git [ở đây](https://git-scm.com/downloads). Khi tải về có thể sử dụng Git trên Git Bash, Git CMD hoặc Git GUI, tùy các bạn thấy cách nào tiện hơn (nhắc nhỏ là giao diện của Git Bash đẹp hơn của Git CMD)
+- Khi làm việc trên máy, tránh làm việc trực tiếp trên nhánh master mà cần phải tạo một nhánh mới cho mỗi vấn đề mình giải quyết, hơn nữa, nếu không tạo nhánh mới sẽ không mở Pull Request được.
+- Sau khi hoàn thành một công việc trên một nhánh được tạo, đẩy nhánh này lên GitHub và **phải mở Pull Request** và ghi rõ mình đã làm những gì để **thông báo** với nhóm là có **thay đổi trong code**. Các thành viên trong nhóm sẽ đánh giá Pull Request, nếu cả nhóm đồng ý, chủ nhân Pull Request đóng Pull Request lại và trên máy của mình, người đó trộn nhánh được tạo vào nhánh master rồi đẩy lên GitHub. Đây sẽ là kết quả cuối cùng được đồng ý đưa lên GitHub vì chỉ nhánh master được đẩy lên mới làm thay đổi trang GitHub.
+- Thường xuyên đảm bảo những gì mình có trong máy được đồng bộ với trang GitHub chính bằng lệnh `git pull`.
+- Chú ý: Git và GitHub **không giống nhau**, GitHub Desktop chỉ giúp làm việc với GitHub trực quan hơn (và nhìn bắt mắt hơn) vì cơ bản chỉ cần trang GitHub chính thống là đủ. Tải Git [ở đây](https://git-scm.com/downloads). Khi tải về có thể sử dụng Git trên Git Bash, Git CMD hoặc Git GUI, tùy các bạn thấy cách nào tiện hơn (nhắc nhỏ là giao diện của Git Bash đẹp hơn của Git CMD)
+
+# Các thao tác
+> Chỉ cần làm một lần
+
+> 1. clone từ GitHub chính (của leader)
+
+> 2. Thực hiện cấu hình thư điện tử và tên người dùng
+
+> 3. Cầu hình email trong thư mục mình làm việc bằng email của GitHub
+
+> Ứng với mỗi nhiệm vụ được giao
+
+> 1. Tạo một nhánh mới trong máy của mình (đọc phần tiếng Anh để biết cú pháp). Không làm trực tiếp trên nhánh master
+
+> 2. Sau khi đã thấy hài lòng với công việc, đẩy nhánh được tạo lên bằng `git push origin <tên nhánh được tạo>` rồi mở `Pull Request`, ghi rõ mình đã làm những gì để mọi người xem qua và kiểm duyệt
+
+> 3. Nếu yêu cầu làm lại, thực hiện lại bước 2
+
+> 4. Nếu nhóm hài lòng, trong máy của mình, trộn nhánh tách rời với nhánh master bằng `git merge` rồi đẩy nhánh master lên GitHub. 
+
+> Làm nhiều lần
+
+> `git log`, `git status`
+
+> `git add`, `git commit`
